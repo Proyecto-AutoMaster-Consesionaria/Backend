@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="206d3899-9f9e-4eff-a60f-99bd3a0aad1f" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000016" />
+      <entry key="S2" value="1.0002797037838014" />
+      <entry key="S5" value="1.0758931953139017" />
+      <entry key="S10" value="1.703715264624455" />
+      <entry key="S30" value="6.10930719993736" />
+      <entry key="S60" value="10.552151318317655" />
+      <entry key="M2" value="14.369891074465958" />
+      <entry key="M5" value="17.606472196600738" />
+      <entry key="M10" value="19.436781781697245" />
+      <entry key="M15" value="20.509800669669886" />
+      <entry key="M30" value="22.29382935485765" />
+      <entry key="H1" value="23.75711966132406" />
+      <entry key="H2" value="24.749379794233928" />
+      <entry key="H4" value="25.33707068159776" />
+      <entry key="D1" value="25.883750623279496" />
+      <entry key="W1" value="25.983244202764656" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.02915728098552523" />
+      <entry key="MS500" value="0.49311635224667955" />
+      <entry key="S2" value="0.8379871346679486" />
+      <entry key="S5" value="0.9317404293047731" />
+      <entry key="S10" value="0.965267024871757" />
+      <entry key="S30" value="0.9882856515007326" />
+      <entry key="S60" value="0.9941255712940565" />
+      <entry key="M2" value="0.9970585023378085" />
+      <entry key="M5" value="1.0008222046378241" />
+      <entry key="M10" value="1.0751951217898874" />
+      <entry key="M15" value="1.2564955788974803" />
+      <entry key="M30" value="1.8751939713010808" />
+      <entry key="H1" value="2.6192627783515126" />
+      <entry key="H2" value="3.20364752647274" />
+      <entry key="H4" value="3.5710591909477594" />
+      <entry key="D1" value="3.9238178203726592" />
+      <entry key="W1" value="3.9889960262310544" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.02915728098552547" />
+      <entry key="MS500" value="0.49386886309468586" />
+      <entry key="S2" value="1.0037038418149669" />
+      <entry key="S5" value="1.4683932885919146" />
+      <entry key="S10" value="2.2543951172417027" />
+      <entry key="S30" value="6.781660327138268" />
+      <entry key="S60" value="11.319406781226885" />
+      <entry key="M2" value="15.226473992218509" />
+      <entry key="M5" value="18.542659286259013" />
+      <entry key="M10" value="20.477652820515903" />
+      <entry key="M15" value="21.742426413146593" />
+      <entry key="M30" value="24.155893997793118" />
+      <entry key="H1" value="26.369181689097534" />
+      <entry key="H2" value="27.94918696951668" />
+      <entry key="H4" value="28.90613548859497" />
+      <entry key="D1" value="29.807224279245506" />
+      <entry key="W1" value="29.97219075345374" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3M1fVGf3d94v18WeISbljTzmG6d" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ProyectoApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_directory_selection&quot;: &quot;C:/Users/AO-Alumno/Desktop/proyecto/proyecto/src/test/java&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/bjoaq/OneDrive/Desktop/AutoMaster Proyecto/backend&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\USER\Desktop\AutoMaster Proyecto\backend" />
+      <recent name="C:\Users\USER\Desktop\AutoMaster Proyecto\backend\.idea" />
+      <recent name="C:\Users\USER\Desktop\AutoMaster Proyecto\backend\src" />
+      <recent name="C:\Users\USER\Desktop\AutoMaster Proyecto\backend\src\main" />
+      <recent name="C:\Users\USER\Desktop\AutoMaster Proyecto\backend\src\main\java\com\automaster\proyecto" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.automaster.proyecto.controller" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ProyectoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="proyecto" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.automaster.proyecto.ProyectoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="206d3899-9f9e-4eff-a60f-99bd3a0aad1f" name="Changes" comment="" />
+      <created>1794523017167</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794523017167</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
